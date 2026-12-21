@@ -9,6 +9,14 @@
 Changes history
 ===============
 
+Version 13.0.1b1, 2026-12-21
+---------------------------
+
+1. Target SDK version has been updated to version 36.
+2. Updated interface translations.
+3. Improved receipt import for Smartcontract and Kazakhtelecom FDO (Kazakhstan), errors fixed.
+4. Fixed bugs in Free and Pro versions.
+
 Version 12.4.4, 2026-11-25
 ---------------------------
 
