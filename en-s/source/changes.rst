@@ -9,7 +9,7 @@
 Changes history
 ===============
 
-Version 13.0.1b1, 2026-12-21
+Version 13.0.1, 2026-12-25
 ---------------------------
 
 1. Target SDK version has been updated to version 36.
